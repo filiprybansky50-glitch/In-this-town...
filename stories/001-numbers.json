@@ -1,0 +1,730 @@
+{
+"name": "SAM",
+"title": "In this town, everyone has a NUMBER above their head",
+"voice": "am_adam",
+"speed": 1.12,
+"shots": [
+{
+"say": "In this town, everyone has a number floating above their head.",
+"set": "street",
+"cam": [
+0,
+2.7,
+11
+],
+"cam2": [
+0,
+2.5,
+8.5
+],
+"look": [
+0,
+2.2,
+0
+],
+"actors": [
+{
+"at": [
+-1.3,
+0,
+-3
+],
+"to": [
+-1.15,
+0,
+1.5
+],
+"do": "walk",
+"num": "0",
+"shirt": "#c94f4f"
+},
+{
+"at": [
+1.3,
+0,
+-5
+],
+"to": [
+1.2,
+0,
+1
+],
+"do": "walk",
+"num": "0",
+"shirt": "#4f8fc9",
+"long": 1,
+"hair": "#a87f3a"
+},
+{
+"at": [
+0,
+0,
+-9
+],
+"to": [
+0,
+0,
+-4
+],
+"do": "walk",
+"num": "1",
+"numColor": "yellow",
+"shirt": "#6fae5a"
+}
+]
+},
+{
+"say": "It shows how many people know your darkest secret.",
+"set": "street",
+"cam": [
+1.6,
+2.2,
+4.4
+],
+"cam2": [
+0.5,
+2.7,
+3.6
+],
+"look": [
+0,
+2.7,
+0
+],
+"actors": [
+{
+"at": [
+0,
+0,
+0
+],
+"do": "look",
+"num": "0",
+"shirt": "#c94f4f"
+}
+]
+},
+{
+"say": "Most people walk around with a zero.",
+"set": "street",
+"cam": [
+-3.2,
+1.6,
+6
+],
+"cam2": [
+-2.2,
+2,
+6
+],
+"look": [
+0,
+2,
+0
+],
+"actors": [
+{
+"at": [
+-2.2,
+0,
+0
+],
+"to": [
+1.4,
+0,
+1
+],
+"rot": 75,
+"do": "walk",
+"num": "0",
+"shirt": "#7a5fc0",
+"long": 1
+},
+{
+"at": [
+2.4,
+0,
+-2
+],
+"to": [
+-1.4,
+0,
+-2
+],
+"rot": -75,
+"do": "walk",
+"num": "0",
+"shirt": "#d08a3c"
+},
+{
+"at": [
+0.3,
+0,
+-5
+],
+"do": "wave",
+"num": "0",
+"shirt": "#4fae9a"
+}
+]
+},
+{
+"say": "The baker has a one. His wife never looks him in the eye.",
+"set": "street",
+"cam": [
+0,
+2.4,
+7.4
+],
+"cam2": [
+0,
+2.5,
+6.4
+],
+"look": [
+0,
+2.2,
+0
+],
+"actors": [
+{
+"at": [
+-0.95,
+0,
+0
+],
+"rot": 10,
+"do": "idle",
+"hat": 1,
+"shirt": "#eeeeea",
+"face": "sad",
+"num": "1",
+"numColor": "yellow"
+},
+{
+"at": [
+1,
+0,
+-0.4
+],
+"rot": 125,
+"do": "idle",
+"shirt": "#b0567c",
+"long": 1,
+"num": "0"
+}
+]
+},
+{
+"say": "And if your number ever turns red, you're gone by morning.",
+"set": "street",
+"red": 1,
+"shake": 0.03,
+"cam": [
+0,
+1.3,
+5.2
+],
+"cam2": [
+0,
+1.6,
+3.3
+],
+"look": [
+0,
+2.5,
+0
+],
+"actors": [
+{
+"at": [
+0,
+0,
+0
+],
+"do": "shake",
+"face": "scared",
+"num": [
+"7",
+"24",
+"99"
+],
+"numColor": [
+"yellow",
+"red",
+"red"
+],
+"shirt": "#5a7a5a"
+}
+]
+},
+{
+"say": "But mine was always strange. Since the day I was born, it's been a two.",
+"set": "room",
+"cam": [
+2.2,
+2.4,
+4.6
+],
+"cam2": [
+1,
+2.5,
+3.6
+],
+"look": [
+0,
+2.4,
+-1
+],
+"actors": [
+{
+"at": [
+0,
+0,
+-1
+],
+"rot": 12,
+"do": "look",
+"num": "2",
+"numColor": "yellow",
+"shirt": "#e07b2e"
+}
+]
+},
+{
+"say": "The problem is, I don't have a secret.",
+"set": "room",
+"cam": [
+0,
+2.3,
+2.6
+],
+"cam2": [
+0,
+2.35,
+1.5
+],
+"look": [
+0,
+2.4,
+-1
+],
+"actors": [
+{
+"at": [
+0,
+0,
+-1
+],
+"do": "idle",
+"face": "sad",
+"num": "2",
+"numColor": "yellow",
+"shirt": "#e07b2e"
+}
+]
+},
+{
+"say": "Last night, I woke up at three A.M., and my whole room was glowing red.",
+"set": "room",
+"red": 1,
+"cam": [
+1.8,
+4.6,
+3.6
+],
+"cam2": [
+0.2,
+3.6,
+2.4
+],
+"look": [
+-2.6,
+1,
+-1.6
+],
+"actors": [
+{
+"at": [
+-3.3,
+1.15,
+-0.4
+],
+"do": "lie",
+"face": "scared",
+"shirt": "#e07b2e"
+}
+]
+},
+{
+"say": "I ran to the mirror. My number was climbing. Ten. Fifty. Two hundred.",
+"set": "room",
+"red": 1,
+"shake": 0.03,
+"cam": [
+0,
+2.7,
+4.4
+],
+"cam2": [
+0,
+2.8,
+2.7
+],
+"look": [
+0,
+2.7,
+-1
+],
+"actors": [
+{
+"at": [
+0,
+0,
+-1
+],
+"do": "shake",
+"face": "scared",
+"num": [
+"3",
+"5",
+"10",
+"50",
+"200"
+],
+"numColor": "red",
+"shirt": "#e07b2e"
+}
+]
+},
+{
+"say": "I opened the front door, and the entire town was standing outside.",
+"set": "street",
+"red": 1,
+"cam": [
+0,
+2,
+8.6
+],
+"cam2": [
+0,
+3.2,
+6.6
+],
+"look": [
+0,
+2,
+-2
+],
+"crowd": {
+"n": 24,
+"z": 0,
+"face": "blank",
+"num": "0",
+"numColor": "white"
+}
+},
+{
+"say": "Nobody said a word. They just stared at me.",
+"set": "street",
+"red": 1,
+"cam": [
+-2.4,
+2.4,
+2.9
+],
+"cam2": [
+2.4,
+2.4,
+2.9
+],
+"look": [
+-1.6,
+2.3,
+0
+],
+"look2": [
+1.6,
+2.3,
+0
+],
+"crowd": {
+"n": 18,
+"z": 0,
+"face": "blank"
+}
+},
+{
+"say": "Then my mom pushed through the crowd, holding an old photo.",
+"set": "street",
+"red": 1,
+"cam": [
+0,
+2.2,
+6.4
+],
+"cam2": [
+0,
+2,
+5
+],
+"look": [
+0,
+1.9,
+0
+],
+"actors": [
+{
+"at": [
+0,
+0,
+-0.6
+],
+"to": [
+0,
+0,
+1.8
+],
+"do": "hold",
+"photo": 1,
+"face": "sad",
+"long": 1,
+"shirt": "#b04a5a",
+"hair": "#5a3a1e"
+}
+],
+"crowd": {
+"n": 18,
+"z": -2,
+"face": "blank"
+}
+},
+{
+"say": "It was our family, ten years ago, standing beside a tiny grave.",
+"set": "grave",
+"cam": [
+0,
+2.8,
+9.5
+],
+"cam2": [
+0,
+2.4,
+7.8
+],
+"look": [
+0,
+1.6,
+0
+],
+"actors": [
+{
+"at": [
+-1.55,
+0,
+0.2
+],
+"rot": 15,
+"face": "sad",
+"long": 1,
+"shirt": "#b04a5a",
+"hair": "#5a3a1e"
+},
+{
+"at": [
+1.55,
+0,
+0.2
+],
+"rot": -15,
+"face": "sad",
+"shirt": "#3f5570"
+}
+]
+},
+{
+"say": "And the name on it, was mine.",
+"set": "grave",
+"shake": 0.02,
+"cam": [
+0.6,
+1.5,
+4
+],
+"cam2": [
+0,
+1.3,
+2.5
+],
+"look": [
+0,
+1.15,
+0
+]
+},
+{
+"say": "We missed you so much, she whispered. So we asked the forest to make another one.",
+"set": "street",
+"red": 1,
+"cam": [
+0.7,
+2.5,
+3.6
+],
+"cam2": [
+0,
+2.4,
+2.2
+],
+"look": [
+0,
+2.3,
+0
+],
+"actors": [
+{
+"at": [
+0,
+0,
+0
+],
+"do": "idle",
+"face": "creepy",
+"long": 1,
+"shirt": "#b04a5a",
+"hair": "#5a3a1e"
+}
+],
+"crowd": {
+"n": 18,
+"z": -3,
+"face": "blank"
+}
+},
+{
+"say": "I looked down at my hands. They were turning into wood.",
+"set": "street",
+"red": 1,
+"shake": 0.02,
+"cam": [
+1.9,
+3.3,
+4.4
+],
+"cam2": [
+1.1,
+3.1,
+3.5
+],
+"look": [
+0,
+1.7,
+0.5
+],
+"actors": [
+{
+"at": [
+0,
+0,
+0
+],
+"do": "hands",
+"face": "scared",
+"hands": "#6b4526",
+"shirt": "#e07b2e"
+}
+]
+},
+{
+"say": "Then every number in town dropped to zero. Except one.",
+"set": "street",
+"cam": [
+0,
+3,
+7
+],
+"cam2": [
+0,
+3.4,
+8
+],
+"look": [
+0,
+2.3,
+-3
+],
+"crowd": {
+"n": 18,
+"z": 0,
+"face": "blank",
+"num": [
+"200",
+"0",
+"0"
+],
+"numColor": [
+"red",
+"white",
+"white"
+]
+},
+"actors": [
+{
+"at": [
+0,
+1.6,
+-6
+],
+"num": "1",
+"numColor": "red",
+"face": "creepy",
+"shirt": "#e07b2e"
+}
+]
+},
+{
+"say": "At the back of the crowd stood a boy with my face. And he was covered in dirt.",
+"hold": 1.4,
+"set": "street",
+"red": 1,
+"shake": 0.02,
+"cam": [
+0,
+2.2,
+6.5
+],
+"cam2": [
+0,
+2.6,
+2.9
+],
+"look": [
+0,
+2.3,
+0
+],
+"actors": [
+{
+"at": [
+0,
+0,
+0
+],
+"do": "point",
+"face": "creepy",
+"skin": "#8a7358",
+"hands": "#5a4030",
+"shirt": "#7a4a24",
+"pants": "#3a2c20",
+"num": "1",
+"numColor": "red"
+}
+],
+"look2": [
+0,
+2.6,
+0
+]
+}
+]
+}
