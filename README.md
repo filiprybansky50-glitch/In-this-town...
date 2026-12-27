@@ -1,7 +1,7 @@
 # In this town...
 
-Makes short vertical animated scary stories: each one has a strange town rule,
-a first-person story and a twist.
+Makes two kinds of short vertical 3D videos: scary "In this town..." stories, and
+"What if...?" simulations (`stories/whatif-*.json`).
 
     ./setup.sh
     .venv/bin/python make.py stories/001-numbers.json   # writes out/001-numbers.mp4
