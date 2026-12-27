@@ -23,6 +23,12 @@ Steps:
    overlapping characters. Then render, and check length, stills and audio level.
 6. Commit the story and any scene changes to the default branch.
 
+Look (the owner wants the style of Roblox "In this town" videos): rounded blocky
+characters with detailed clothes and chunky hair, soft shadows, glowing lights,
+misty nights, and one yellow-green caption word at a time. Give each character a
+`top` ("hoodie", "puffer", "flannel" or "stripe"), hair and colours. Never use the
+Roblox name, logo or real game assets in the video.
+
 Defaults: voice `am_adam`, vertical 1080x1920, public, not made for kids.
 This repository is public: never commit keys, upload links, account details or
 finished videos.
