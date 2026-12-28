@@ -1,0 +1,590 @@
+{
+ "title": "In this town, every lie grows a flower on your roof",
+ "style": "classic",
+ "voice": "am_adam",
+ "speed": 1.1,
+ "shots": [
+  {
+   "say": "In this town, every lie you tell grows a flower on your roof.",
+   "set": "suburb",
+   "cam": [
+    0,
+    2.4,
+    12
+   ],
+   "cam2": [
+    0,
+    3.6,
+    11.5
+   ],
+   "look": [
+    0,
+    3.6,
+    -6
+   ],
+   "actors": [
+    {
+     "at": [
+      -1.2,
+      0,
+      1
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "do": "look"
+    }
+   ],
+   "roses": 6
+  },
+  {
+   "say": "A small lie, and one rose pops up. Everybody can see it.",
+   "set": "suburb",
+   "cam": [
+    0,
+    2.8,
+    13
+   ],
+   "cam2": [
+    0,
+    2.8,
+    11.5
+   ],
+   "look": [
+    0,
+    3.8,
+    -6
+   ],
+   "actors": [
+    {
+     "at": [
+      -1.4,
+      0,
+      1
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "do": "point",
+     "rot": 150
+    }
+   ],
+   "roses": 1
+  },
+  {
+   "say": "I am ten, and I have never told a lie. Not one.",
+   "set": "suburb",
+   "cam": [
+    0,
+    2.4,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.3,
+    6.5
+   ],
+   "look": [
+    0,
+    2.1,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "do": "wave"
+    }
+   ],
+   "roses": 0
+  },
+  {
+   "say": "So why was our roof completely covered in roses?",
+   "set": "suburb",
+   "cam": [
+    0,
+    2.4,
+    12
+   ],
+   "cam2": [
+    0,
+    3.6,
+    11.5
+   ],
+   "look": [
+    0,
+    5,
+    -7
+   ],
+   "actors": [
+    {
+     "at": [
+      1.2,
+      0,
+      1
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "face": "scared",
+     "do": "idle"
+    }
+   ],
+   "roses": 60
+  },
+  {
+   "say": "It's only me and my mom. So every single one was hers.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    9
+   ],
+   "cam2": [
+    0,
+    2.4,
+    8
+   ],
+   "look": [
+    0,
+    2,
+    -0.5
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0.3
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "rot": 20,
+     "face": "sad"
+    },
+    {
+     "at": [
+      1.1,
+      0,
+      0
+     ],
+     "shirt": "#e0508a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#6a3a1e",
+     "face": "smile",
+     "rot": -20
+    }
+   ]
+  },
+  {
+   "say": "I started listening. At dinner she said, I already ate.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    9
+   ],
+   "cam2": [
+    0,
+    2.4,
+    8
+   ],
+   "look": [
+    0,
+    2.2,
+    -0.5
+   ],
+   "actors": [
+    {
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "shirt": "#e0508a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#6a3a1e",
+     "face": "smile",
+     "rot": -15
+    },
+    {
+     "at": [
+      -1,
+      0,
+      0.2
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "rot": 25,
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "When I saw her shivering, she said, I'm not cold.",
+   "set": "suburb",
+   "cam": [
+    0,
+    2.4,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.3,
+    6.5
+   ],
+   "look": [
+    0,
+    2.3,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#e0508a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#6a3a1e",
+     "face": "smile",
+     "do": "shake"
+    }
+   ],
+   "roses": 62
+  },
+  {
+   "say": "And every night she told me, I'm not tired, sweetheart.",
+   "set": "home",
+   "cam": [
+    0,
+    2.3,
+    4
+   ],
+   "cam2": [
+    0,
+    2.3,
+    3
+   ],
+   "look": [
+    0,
+    2.3,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#e0508a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#6a3a1e",
+     "face": "smile",
+     "do": "idle"
+    }
+   ]
+  },
+  {
+   "say": "Then one night, the front door clicked. It was two in the morning.",
+   "set": "home",
+   "cam": [
+    1.5,
+    2.6,
+    6.5
+   ],
+   "cam2": [
+    0.8,
+    2.4,
+    5.5
+   ],
+   "look": [
+    0,
+    2,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "do": "look",
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "I followed her across town, all the way to the old bakery.",
+   "set": "suburb",
+   "cam": [
+    0,
+    2.8,
+    13
+   ],
+   "cam2": [
+    0,
+    2.8,
+    11.5
+   ],
+   "look": [
+    0,
+    2.2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.4,
+      0,
+      1
+     ],
+     "shirt": "#e0508a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#6a3a1e",
+     "face": "smile",
+     "to": [
+      2,
+      0,
+      1
+     ],
+     "rot": 90,
+     "do": "walk"
+    },
+    {
+     "at": [
+      -2.4,
+      0,
+      1.6
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "to": [
+      -0.8,
+      0,
+      1.6
+     ],
+     "rot": 90,
+     "do": "walk",
+     "face": "scared"
+    }
+   ],
+   "roses": 64
+  },
+  {
+   "say": "Through the window, I saw her on her knees, scrubbing the floor.",
+   "set": "bakery",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2,
+    5.2
+   ],
+   "look": [
+    0,
+    1.4,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      -0.6,
+      0
+     ],
+     "shirt": "#e0508a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#6a3a1e",
+     "face": "sad",
+     "do": "hands"
+    }
+   ]
+  },
+  {
+   "say": "On the wall was a calendar. My birthday had a big red circle, and one word. Bike.",
+   "set": "bakery",
+   "cam": [
+    0,
+    3,
+    7.5
+   ],
+   "cam2": [
+    0,
+    3,
+    6
+   ],
+   "look": [
+    0,
+    2.4,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "shirt": "#e0508a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#6a3a1e",
+     "face": "sad",
+     "rot": 25
+    }
+   ]
+  },
+  {
+   "say": "All those roses weren't hiding something bad. They were hiding how hard she was trying.",
+   "set": "suburb",
+   "cam": [
+    0,
+    2.4,
+    12
+   ],
+   "cam2": [
+    0,
+    3.6,
+    11.5
+   ],
+   "look": [
+    0,
+    5,
+    -7
+   ],
+   "actors": [
+    {
+     "at": [
+      1.1,
+      0,
+      1
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "face": "sad"
+    }
+   ],
+   "roses": 70
+  },
+  {
+   "say": "At breakfast, I looked her in the eyes and said, I don't want a bike anymore.",
+   "set": "home",
+   "cam": [
+    0,
+    2.3,
+    4
+   ],
+   "cam2": [
+    0,
+    2.3,
+    3
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "do": "idle"
+    }
+   ]
+  },
+  {
+   "say": "And right above my window, my very first rose grew. A blue one.",
+   "set": "suburb",
+   "cam": [
+    0,
+    3,
+    11
+   ],
+   "cam2": [
+    -1.2,
+    3.2,
+    4
+   ],
+   "look": [
+    0,
+    3.2,
+    -6
+   ],
+   "actors": [
+    {
+     "at": [
+      1.4,
+      0,
+      -2
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "scale": 0.85,
+     "face": "smile"
+    }
+   ],
+   "roses": 71,
+   "hold": 1.5,
+   "mine": 1,
+   "look2": [
+    -1.9,
+    3.3,
+    -6
+   ]
+  }
+ ]
+}

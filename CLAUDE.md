@@ -26,7 +26,16 @@ Steps:
    overlapping characters. Then render, and check length, stills and audio level.
 6. Commit the story and any scene changes to the default branch.
 
-Look (the owner wants the style of Roblox "In this town" videos): rounded blocky
+Two looks, one of each per day (the owner's choice):
+
+- **9:00, night style** (no `style` field): the look described below.
+- **17:00, classic style** (`"style": "classic"`, file `stories/classic-NNN-name.json`):
+  yellow round-headed characters, white captions, bright warm sets (`suburb`, `home`,
+  `bakery`; add more as needed) and a heartfelt story with an emotional twist
+  rather than horror. See `stories/classic-001-roses.json`. Show what the narration
+  mentions on screen.
+
+Night style (the owner wants the style of Roblox "In this town" videos): rounded blocky
 characters with detailed clothes and chunky hair, soft shadows, glowing lights,
 misty nights, and one yellow-green caption word at a time. Give each character a
 `top` ("hoodie", "puffer", "flannel" or "stripe"), hair and colours. Never use the
