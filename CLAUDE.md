@@ -1,7 +1,8 @@
 # Making a new video
 
 Both daily slots (9:00 and 17:00 Central European time) post "In this town..."
-videos, each a different story.
+videos, each a different story. Both are made and uploaded in one run just
+after 9:00: the first public, the second private with `publishAt` set to 17:00.
 
 - **"In this town..."**: `stories/NNN-name.json`. A strange town rule, a
   first-person scary story and a twist. About 1 minute, night sets.
