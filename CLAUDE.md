@@ -1,13 +1,15 @@
 # Making a new video
 
-There are two kinds, one per posting slot (Central European time):
+Both daily slots (9:00 and 17:00 Central European time) post "In this town..."
+videos, each a different story.
 
-- **9:00, "In this town..."**: `stories/NNN-name.json`. A strange town rule, a
+- **"In this town..."**: `stories/NNN-name.json`. A strange town rule, a
   first-person scary story and a twist. About 1 minute, night sets.
-- **17:00, "What if...?"**: `stories/whatif-NNN-name.json`. A 3D simulation of
-  "What if X happened for 5 seconds?", with `"mood": "bright"`, a second-by-second
-  countdown in each shot's `tag`, and one short fact in `stat`. 35 to 60
-  seconds, daylight sets, moving `props`. Ends by asking what to do next.
+- **"What if...?"** (not scheduled; only if the owner asks):
+  `stories/whatif-NNN-name.json`. A 3D simulation of "What if X happened for 5
+  seconds?", with `"mood": "bright"`, a second-by-second countdown in each shot's
+  `tag`, and one short fact in `stat`. 35 to 60 seconds, daylight sets, moving
+  `props`. Ends by asking what to do next.
 
 Steps:
 
