@@ -29,6 +29,11 @@ misty nights, and one yellow-green caption word at a time. Give each character a
 `top` ("hoodie", "puffer", "flannel" or "stripe"), hair and colours. Never use the
 Roblox name, logo or real game assets in the video.
 
+Music: `music.py` composes quiet background music for every video (creepy music box,
+or upbeat when `mood` is "bright"; the melody changes per story). The owner wants it
+in the background only, never loud: keep `music_db` at its default of -19 (dB
+relative to the voice) or lower.
+
 Defaults: voice `am_adam`, vertical 1080x1920, public, not made for kids.
 This repository is public: never commit keys, upload links, account details or
 finished videos.
