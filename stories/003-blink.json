@@ -1,0 +1,505 @@
+{
+ "title": "In this town, when the streetlights blink, pretend to be asleep",
+ "voice": "am_adam",
+ "speed": 1.1,
+ "shots": [
+  {
+   "say": "In this town, when the streetlights blink, you have to pretend you're asleep.",
+   "set": "street",
+   "cam": [
+    0,
+    2.7,
+    11
+   ],
+   "cam2": [
+    0,
+    2.5,
+    8.5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "look"
+    }
+   ]
+  },
+  {
+   "say": "It doesn't matter where you are. You lie down, close your eyes, and you don't move.",
+   "set": "street",
+   "cam": [
+    0,
+    3.6,
+    7
+   ],
+   "cam2": [
+    0,
+    3,
+    5.5
+   ],
+   "look": [
+    0,
+    0.6,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1.4,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "lie"
+    },
+    {
+     "at": [
+      1.4,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#151515",
+     "do": "lie"
+    }
+   ]
+  },
+  {
+   "say": "Because something walks down Maple Street, checking who is still awake.",
+   "set": "street",
+   "cam": [
+    0,
+    2.6,
+    9
+   ],
+   "cam2": [
+    0,
+    2.4,
+    7
+   ],
+   "look": [
+    0,
+    2,
+    -3
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -9
+     ],
+     "shirt": "#111118",
+     "top": "puffer",
+     "hair": "#000",
+     "do": "walk",
+     "to": [
+      0,
+      0,
+      -3
+     ],
+     "face": "creepy",
+     "scale": 1.4
+    }
+   ]
+  },
+  {
+   "say": "I've done it since I was little. Mom says I'm the best pretender in town.",
+   "set": "room",
+   "cam": [
+    0,
+    2.5,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.8
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#151515",
+     "do": "idle",
+     "rot": 20,
+     "face": "smile"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "idle",
+     "rot": -20,
+     "scale": 0.8,
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Last night, the lights blinked while I was walking home.",
+   "set": "street",
+   "cam": [
+    0,
+    2.7,
+    11
+   ],
+   "cam2": [
+    0,
+    2.5,
+    8.5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -4
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "walk",
+     "to": [
+      0,
+      0,
+      1.5
+     ]
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "I dropped right there on the sidewalk and shut my eyes.",
+   "set": "street",
+   "cam": [
+    1.6,
+    3.4,
+    5
+   ],
+   "cam2": [
+    0.8,
+    2.6,
+    3.6
+   ],
+   "look": [
+    0,
+    0.5,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "lie",
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "Footsteps came closer. Then they stopped, right next to my head.",
+   "set": "street",
+   "cam": [
+    0,
+    1.4,
+    6
+   ],
+   "cam2": [
+    0,
+    1.2,
+    4.2
+   ],
+   "look": [
+    0,
+    1.4,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "lie",
+     "face": "blank"
+    },
+    {
+     "at": [
+      1.8,
+      0,
+      -1
+     ],
+     "shirt": "#111118",
+     "top": "puffer",
+     "hair": "#000",
+     "do": "idle",
+     "face": "creepy",
+     "scale": 1.4
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "And a voice whispered, you can get up. It's me.",
+   "set": "street",
+   "cam": [
+    0,
+    2.4,
+    4
+   ],
+   "cam2": [
+    0,
+    2.35,
+    2.8
+   ],
+   "look": [
+    0,
+    2.25,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#151515",
+     "do": "idle",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "It was my mom's voice. So I almost opened my eyes.",
+   "set": "street",
+   "cam": [
+    1.2,
+    3,
+    4.6
+   ],
+   "cam2": [
+    0.5,
+    2.4,
+    3
+   ],
+   "look": [
+    0,
+    0.6,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "lie",
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "But then my phone buzzed in my pocket.",
+   "set": "street",
+   "cam": [
+    0,
+    4.6,
+    2.6
+   ],
+   "cam2": [
+    0,
+    3.2,
+    1.8
+   ],
+   "look": [
+    0,
+    0.4,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "do": "lie",
+     "face": "scared"
+    }
+   ],
+   "shake": 0.02
+  },
+  {
+   "say": "I peeked at the screen, without moving my head. It said, Mom.",
+   "set": "room",
+   "cam": [
+    0,
+    2.4,
+    4
+   ],
+   "cam2": [
+    0,
+    2.35,
+    2.8
+   ],
+   "look": [
+    0,
+    2.25,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#151515",
+     "do": "hold",
+     "face": "scared"
+    }
+   ],
+   "stat": "1 new message: MOM"
+  },
+  {
+   "say": "The message said, I'm lying on the kitchen floor. Don't listen to me.",
+   "set": "room",
+   "cam": [
+    0,
+    3.4,
+    6
+   ],
+   "cam2": [
+    0,
+    2.8,
+    4.4
+   ],
+   "look": [
+    0,
+    0.6,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#151515",
+     "do": "lie",
+     "face": "scared"
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "The voice above me laughed. And then it said, you just looked.",
+   "set": "street",
+   "cam": [
+    0,
+    2.4,
+    4
+   ],
+   "cam2": [
+    0,
+    2.35,
+    2.8
+   ],
+   "look": [
+    0,
+    2.25,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#151515",
+     "do": "idle",
+     "face": "creepy"
+    }
+   ],
+   "red": 1,
+   "shake": 0.03,
+   "hold": 1.4
+  }
+ ]
+}
