@@ -1,12 +1,13 @@
 # Making a new video
 
-Both daily slots (9:00 and 17:00 Central European time) post "In this town..."
-videos, each a different story. Both are made and uploaded in one run just
-after 9:00: the first public, the second private with `publishAt` set to 17:00.
+Four videos a day (the owner's choice), at 9:00, 13:00, 17:00 and 21:00 Central
+European time. All are made and uploaded in one run just after 9:00: the first
+public, the others private with `publishAt` set to their slot. Claude picks the
+ideas; make them strong (a hook in the first sentence, a clear twist or payoff).
 
 - **"In this town..."**: `stories/NNN-name.json`. A strange town rule, a
   first-person scary story and a twist. About 1 minute, night sets.
-- **"What if...?"** (not scheduled; only if the owner asks):
+- **"What if...?"** (the 13:00 slot):
   `stories/whatif-NNN-name.json`. A 3D simulation of "What if X happened for 5
   seconds?", with `"mood": "bright"`, a second-by-second countdown in each shot's
   `tag`, and one short fact in `stat`. 35 to 60 seconds, daylight sets, moving
@@ -26,14 +27,14 @@ Steps:
    overlapping characters. Then render, and check length, stills and audio level.
 6. Commit the story and any scene changes to the default branch.
 
-Two looks, one of each per day (the owner's choice):
+Daily line-up:
 
-- **9:00, night style** (no `style` field): the look described below.
+- **9:00 and 21:00, night style** (no `style` field): scary "In this town" story.
+- **13:00**: "What if...?" (facts checked, see step 3).
 - **17:00, classic style** (`"style": "classic"`, file `stories/classic-NNN-name.json`):
   yellow round-headed characters, white captions, bright warm sets (`suburb`, `home`,
   `bakery`; add more as needed) and a heartfelt story with an emotional twist
-  rather than horror. See `stories/classic-001-roses.json`. Show what the narration
-  mentions on screen.
+  rather than horror. Show what the narration mentions on screen.
 
 Night style (the owner wants the style of Roblox "In this town" videos): rounded blocky
 characters with detailed clothes and chunky hair, soft shadows, glowing lights,
