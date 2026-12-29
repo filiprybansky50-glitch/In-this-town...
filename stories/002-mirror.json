@@ -1,0 +1,697 @@
+{
+ "title": "In this town, your reflection is three seconds late",
+ "voice": "am_adam",
+ "speed": 1.1,
+ "shots": [
+  {
+   "say": "In this town, everyone's reflection is three seconds late.",
+   "set": "room",
+   "cam": [
+    -0.6,
+    2.7,
+    5.6
+   ],
+   "cam2": [
+    -0.4,
+    2.5,
+    4.6
+   ],
+   "look": [
+    0.5,
+    1.9,
+    -2.5
+   ],
+   "actors": [
+    {
+     "at": [
+      2,
+      0,
+      -0.8
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "wave",
+     "rot": 180
+    },
+    {
+     "at": [
+      0,
+      0,
+      -3.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "scale": 0.85
+    }
+   ]
+  },
+  {
+   "say": "You wave at the mirror, and you wait. One. Two. Three. Then it waves back.",
+   "set": "room",
+   "cam": [
+    -0.4,
+    2.6,
+    5
+   ],
+   "cam2": [
+    -0.3,
+    2.5,
+    4.5
+   ],
+   "look": [
+    0.5,
+    1.9,
+    -2.5
+   ],
+   "actors": [
+    {
+     "at": [
+      2,
+      0,
+      -0.8
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "rot": 180
+    },
+    {
+     "at": [
+      0,
+      0,
+      -3.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "wave",
+     "scale": 0.85
+    }
+   ]
+  },
+  {
+   "say": "Nobody here thinks it's strange.",
+   "set": "street",
+   "cam": [
+    0,
+    2.6,
+    10
+   ],
+   "cam2": [
+    0,
+    2.4,
+    8
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1.3,
+      0,
+      -3
+     ],
+     "shirt": "#8a5a3a",
+     "top": "flannel",
+     "hair": "#777",
+     "do": "walk",
+     "to": [
+      -1.2,
+      0,
+      1
+     ]
+    },
+    {
+     "at": [
+      1.3,
+      0,
+      -4
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#4a2a14",
+     "do": "walk",
+     "to": [
+      1.2,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Men shave slowly. Women do their makeup twice.",
+   "set": "room",
+   "cam": [
+    0,
+    2.5,
+    6
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5
+   ],
+   "look": [
+    0,
+    2,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#8a5a3a",
+     "top": "flannel",
+     "hair": "#777",
+     "do": "look",
+     "rot": 20
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#4a2a14",
+     "do": "look",
+     "rot": -20
+    }
+   ]
+  },
+  {
+   "say": "But every kid learns one rule before they learn to read.",
+   "set": "street",
+   "cam": [
+    0,
+    2.4,
+    8
+   ],
+   "cam2": [
+    0,
+    2.3,
+    6.5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#4a2a14",
+     "do": "idle",
+     "rot": 20,
+     "face": "sad"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0.3
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "rot": -20,
+     "scale": 0.75,
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "If your reflection ever moves first, cover the mirror, and run.",
+   "set": "room",
+   "cam": [
+    0.6,
+    2.6,
+    4.6
+   ],
+   "cam2": [
+    0.2,
+    2.4,
+    3
+   ],
+   "look": [
+    0,
+    2,
+    -3.5
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -3.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "point",
+     "scale": 0.85,
+     "face": "creepy"
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "Mine never did. In fact, mine was always perfectly on time with me.",
+   "set": "room",
+   "cam": [
+    -0.6,
+    2.7,
+    5.6
+   ],
+   "cam2": [
+    -0.4,
+    2.5,
+    4.6
+   ],
+   "look": [
+    0.5,
+    1.9,
+    -2.5
+   ],
+   "actors": [
+    {
+     "at": [
+      2,
+      0,
+      -0.8
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "wave",
+     "rot": 180
+    },
+    {
+     "at": [
+      0,
+      0,
+      -3.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "wave",
+     "scale": 0.85
+    }
+   ]
+  },
+  {
+   "say": "My parents said I was just lucky. But they never looked me in the eye when they said it.",
+   "set": "room",
+   "cam": [
+    0,
+    2.5,
+    6.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1.1,
+      0,
+      0
+     ],
+     "shirt": "#8a5a3a",
+     "top": "flannel",
+     "hair": "#777",
+     "do": "idle",
+     "rot": 30,
+     "face": "sad"
+    },
+    {
+     "at": [
+      1.1,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#4a2a14",
+     "do": "idle",
+     "rot": -30,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "Last night, I woke up at three A.M. Someone was tapping on glass.",
+   "set": "room",
+   "cam": [
+    1.8,
+    4.4,
+    4
+   ],
+   "cam2": [
+    0.4,
+    3.6,
+    2.8
+   ],
+   "look": [
+    -2.4,
+    1,
+    -1.6
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.3,
+      1.15,
+      -0.4
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "lie",
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "It was coming from the mirror.",
+   "set": "room",
+   "cam": [
+    0,
+    2.3,
+    3.4
+   ],
+   "cam2": [
+    0,
+    2.2,
+    1.6
+   ],
+   "look": [
+    0,
+    1.9,
+    -3.5
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -3.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "scale": 0.85,
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "The boy inside looked exactly like me. But I was standing still, and he was crying.",
+   "set": "room",
+   "cam": [
+    0,
+    2.3,
+    2.4
+   ],
+   "cam2": [
+    0,
+    2.2,
+    1
+   ],
+   "look": [
+    0,
+    1.9,
+    -3.5
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -3.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "scale": 0.85,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "He pressed his hands against the glass and said, please. You've had it long enough.",
+   "set": "room",
+   "cam": [
+    0,
+    2.4,
+    2.8
+   ],
+   "cam2": [
+    0,
+    2.3,
+    1.4
+   ],
+   "look": [
+    0,
+    1.9,
+    -3.5
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -3.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "hands",
+     "scale": 0.85,
+     "face": "sad"
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "I ran to my parents' room. Their mirror was covered. So was every mirror in the house.",
+   "set": "room",
+   "cam": [
+    1,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.5,
+    4.6
+   ],
+   "look": [
+    0,
+    2,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      1.6,
+      0,
+      0.5
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "run",
+     "to": [
+      1.3,
+      0,
+      -1.6
+     ],
+     "face": "scared"
+    }
+   ],
+   "red": 1,
+   "props": [
+    {
+     "size": [
+      1.9,
+      3.1,
+      0.12
+     ],
+     "at": [
+      0,
+      1.9,
+      -3.6
+     ],
+     "color": "#7d6a55"
+    },
+    {
+     "size": [
+      2.1,
+      0.3,
+      0.2
+     ],
+     "at": [
+      0,
+      3.4,
+      -3.55
+     ],
+     "color": "#9a866c"
+    }
+   ]
+  },
+  {
+   "say": "Then my mom whispered, ten years ago, our son reached into the mirror. And something else climbed out.",
+   "set": "room",
+   "cam": [
+    0,
+    2.5,
+    4.6
+   ],
+   "cam2": [
+    0,
+    2.4,
+    3
+   ],
+   "look": [
+    0,
+    2.3,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#4a2a14",
+     "do": "idle",
+     "face": "sad",
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "say": "That's why my reflection is never late.",
+   "set": "room",
+   "cam": [
+    0,
+    2.4,
+    4
+   ],
+   "cam2": [
+    0,
+    2.4,
+    2.6
+   ],
+   "look": [
+    0,
+    2.3,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -1
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "blank"
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "I'm not the boy. I'm the thing that's copying him.",
+   "set": "room",
+   "cam": [
+    0,
+    2.4,
+    3
+   ],
+   "cam2": [
+    0,
+    2.4,
+    1.5
+   ],
+   "look": [
+    0,
+    2.35,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -1
+     ],
+     "shirt": "#2f9e8f",
+     "top": "puffer",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "creepy"
+    }
+   ],
+   "red": 1,
+   "shake": 0.02,
+   "hold": 1.4
+  }
+ ]
+}
