@@ -1,10 +1,16 @@
 # Making a new video
 
-Eight videos a day (the owner's choice; Claude picks ideas and times), in Central
-European time: 9:00, 11:00, 13:00, 15:00, 17:00, 19:00, 21:00 and 23:00. All are
-made and uploaded in one run just after 9:00: the first public, the others private
-with `publishAt` set to their slot. Make them strong (a hook in the first
-sentence, a clear twist or payoff) and follow current trends where they fit.
+Three videos a day, so the channel can qualify for monetization (the owner's
+goal), in Central European time: 9:00, 15:00 and 21:00. All are made and uploaded
+in one run just after 9:00: the first public, the others private with `publishAt`.
+
+Monetization rules of thumb (avoid mass-produced, template-like content):
+
+- Quality over quantity: 45 to 60 seconds, a real plot with setup and payoff.
+- Vary each video: different story structure, sets, characters, camera work,
+  narrator viewpoint and title pattern. Do not start every script or title the
+  same way. Add new sets or props regularly.
+- No shock made only to disturb, no misleading titles, no copied content.
 
 - **"In this town..."**: `stories/NNN-name.json`. A strange town rule, a
   first-person scary story and a twist. About 1 minute, night sets.
@@ -28,16 +34,14 @@ Steps:
    overlapping characters. Then render, and check length, stills and audio level.
 6. Commit the story and any scene changes to the default branch.
 
-Daily line-up:
+Daily line-up (change the mix when the channel's results suggest it):
 
-- **9:00, 15:00, 21:00, night style** (no `style` field): scary "In this town" story.
-- **11:00 and 19:00**: "What if...?" (facts checked, see step 3).
-- **13:00 and 17:00, classic style** (`"style": "classic"`, file
+- **9:00, night style** (no `style` field): scary "In this town" story.
+- **15:00, classic style** (`"style": "classic"`, file
   `stories/classic-NNN-name.json`): yellow round-headed characters, white captions,
-  bright warm sets (`suburb`, `home`, `bakery`; add more as needed) and a heartfelt
-  story with an emotional twist. Show what the narration mentions on screen.
-- **23:00, trend slot**: search the web that morning for what is trending in short
-  videos and make an original take on it (file `stories/trend-NNN-name.json`).
+  bright warm sets and a heartfelt story with an emotional twist.
+- **21:00**: alternate "What if...?" (facts checked, see step 3) and a trend-inspired
+  original (file `stories/trend-NNN-name.json`).
 
 Trends are inspiration only: no copied scripts, characters, brands, real people,
 music or footage, no made-up news, and no dangerous challenges.
