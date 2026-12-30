@@ -1,0 +1,544 @@
+{
+ "title": "In this town, the ice cream truck only comes at midnight",
+ "voice": "am_adam",
+ "speed": 1.1,
+ "shots": [
+  {
+   "say": "In this town, the ice cream truck only comes at midnight.",
+   "set": "street",
+   "cam": [
+    0,
+    3,
+    12
+   ],
+   "cam2": [
+    0,
+    2.8,
+    9.5
+   ],
+   "look": [
+    0,
+    2,
+    -4
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "truck",
+     "at": [
+      0,
+      0,
+      -22
+     ],
+     "to": [
+      0,
+      0,
+      -6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And every parent has the same rule. Never, ever buy from it.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#2a1a10",
+     "do": "idle",
+     "rot": 20,
+     "face": "sad"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#8a5a3a",
+     "top": "flannel",
+     "hair": "#333",
+     "do": "idle",
+     "rot": -20,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "My little brother Max loved ice cream more than anything.",
+   "set": "room",
+   "cam": [
+    0,
+    2.4,
+    4.2
+   ],
+   "cam2": [
+    0,
+    2.35,
+    3
+   ],
+   "look": [
+    0,
+    2.25,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9402a",
+     "top": "puffer",
+     "hair": "#c98a2a",
+     "pants": "#31508c",
+     "do": "idle",
+     "scale": 1,
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "One night, we heard the music outside our window.",
+   "set": "street",
+   "cam": [
+    2,
+    3,
+    10
+   ],
+   "cam2": [
+    1,
+    2.6,
+    8
+   ],
+   "look": [
+    0,
+    2,
+    -3
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "truck",
+     "at": [
+      0,
+      0,
+      -10
+     ],
+     "to": [
+      0,
+      0,
+      -5
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Max grabbed his coins and ran. I was too slow.",
+   "set": "street",
+   "cam": [
+    0,
+    3,
+    11
+   ],
+   "cam2": [
+    0,
+    2.8,
+    9
+   ],
+   "look": [
+    0,
+    1.8,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      3
+     ],
+     "shirt": "#d9402a",
+     "top": "puffer",
+     "hair": "#c98a2a",
+     "pants": "#31508c",
+     "do": "run",
+     "scale": 0.72,
+     "to": [
+      0,
+      0,
+      -1.8
+     ],
+     "rot": 180
+    }
+   ],
+   "props": [
+    {
+     "kind": "truck",
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "to": [
+      0,
+      0,
+      -6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I watched a long white hand reach down and give him a cone.",
+   "set": "street",
+   "cam": [
+    3.4,
+    2.6,
+    6
+   ],
+   "cam2": [
+    2.6,
+    2.4,
+    4.4
+   ],
+   "look": [
+    0,
+    1.8,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      1.2,
+      0,
+      -2.6
+     ],
+     "shirt": "#d9402a",
+     "top": "puffer",
+     "hair": "#c98a2a",
+     "pants": "#31508c",
+     "do": "idle",
+     "scale": 0.72,
+     "rot": -70,
+     "face": "smile"
+    },
+    {
+     "at": [
+      -0.4,
+      0,
+      -2.8
+     ],
+     "shirt": "#eeeeee",
+     "top": "puffer",
+     "hair": "#333",
+     "do": "idle",
+     "rot": 70,
+     "skin": "#e8e8ee",
+     "face": "creepy",
+     "scale": 1.35
+    }
+   ],
+   "props": [],
+   "red": 1
+  },
+  {
+   "say": "Then the truck drove away. And Max was gone.",
+   "set": "street",
+   "cam": [
+    0,
+    3,
+    11
+   ],
+   "cam2": [
+    0,
+    3.4,
+    12
+   ],
+   "look": [
+    0,
+    2,
+    -8
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      2
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "look",
+     "rot": 180
+    }
+   ],
+   "props": [
+    {
+     "kind": "truck",
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "to": [
+      0,
+      0,
+      -30
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I screamed for my mom. She just looked at me and asked, who is Max?",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#2a1a10",
+     "do": "idle",
+     "rot": 25,
+     "face": "blank"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "rot": -25,
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "His bed was gone. His photos. His shoes by the door.",
+   "set": "room",
+   "cam": [
+    0,
+    2.8,
+    7
+   ],
+   "cam2": [
+    -1,
+    2.4,
+    5
+   ],
+   "look": [
+    -2,
+    1,
+    -1.5
+   ],
+   "actors": [
+    {
+     "at": [
+      1.2,
+      0,
+      0.5
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "rot": -70,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "It's been a year. Nobody remembers him but me.",
+   "set": "room",
+   "cam": [
+    0,
+    2.4,
+    4.2
+   ],
+   "cam2": [
+    0,
+    2.35,
+    3
+   ],
+   "look": [
+    0,
+    2.25,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "Tonight, at midnight, I heard the music again.",
+   "set": "street",
+   "cam": [
+    0,
+    2.8,
+    10
+   ],
+   "cam2": [
+    0,
+    2.6,
+    8
+   ],
+   "look": [
+    0,
+    2,
+    -4
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "truck",
+     "at": [
+      0,
+      0,
+      -24
+     ],
+     "to": [
+      0,
+      0,
+      -6
+     ]
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "But it wasn't a song anymore. It was Max, singing my name.",
+   "set": "street",
+   "cam": [
+    1,
+    2.4,
+    7
+   ],
+   "cam2": [
+    0.4,
+    2.2,
+    4.6
+   ],
+   "look": [
+    0,
+    1.8,
+    -5
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "truck",
+     "at": [
+      0,
+      0,
+      -6
+     ],
+     "to": [
+      0,
+      0,
+      -6
+     ]
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "And I already have my coins in my hand.",
+   "set": "street",
+   "cam": [
+    0,
+    2.4,
+    4.6
+   ],
+   "cam2": [
+    0,
+    2.35,
+    3
+   ],
+   "look": [
+    0,
+    2.2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "hold",
+     "face": "blank"
+    }
+   ],
+   "props": [],
+   "red": 1,
+   "hold": 1.5
+  }
+ ]
+}

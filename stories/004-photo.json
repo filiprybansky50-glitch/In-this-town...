@@ -1,0 +1,500 @@
+{
+ "title": "In this town, never count your family photo at night",
+ "voice": "am_adam",
+ "speed": 1.1,
+ "shots": [
+  {
+   "say": "In this town, you never count the people in your family photo after dark.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    6.6
+   ],
+   "cam2": [
+    0,
+    2.6,
+    5.2
+   ],
+   "look": [
+    0,
+    2.6,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "photo",
+     "n": 4,
+     "at": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "People say it's a silly rule. Grandma says it's the only rule that matters.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#bbbbbb",
+     "do": "idle",
+     "rot": 20,
+     "face": "sad"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "rot": -20,
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "There are four of us. Mom, Dad, me, and my little brother.",
+   "set": "room",
+   "cam": [
+    0,
+    2.8,
+    9
+   ],
+   "cam2": [
+    0,
+    2.6,
+    7.5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -2,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#2a1a10",
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -0.7,
+      0,
+      0
+     ],
+     "shirt": "#8a5a3a",
+     "top": "flannel",
+     "hair": "#333",
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.7,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.9,
+      0,
+      0.3
+     ],
+     "shirt": "#d9402a",
+     "top": "puffer",
+     "hair": "#c98a2a",
+     "pants": "#31508c",
+     "do": "idle",
+     "scale": 0.72,
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "say": "Last night, I couldn't sleep. The photo was right there in the hallway.",
+   "set": "room",
+   "cam": [
+    1.6,
+    2.8,
+    6
+   ],
+   "cam2": [
+    0.8,
+    2.6,
+    4.6
+   ],
+   "look": [
+    0,
+    2.3,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      1.3,
+      0,
+      -1
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "look",
+     "rot": -150
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "So I counted. One. Two. Three. Four.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    6.6
+   ],
+   "cam2": [
+    0,
+    2.6,
+    5.2
+   ],
+   "look": [
+    0,
+    2.6,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "photo",
+     "n": 4,
+     "at": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I counted again, just to be sure. Five.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.6,
+    5
+   ],
+   "look": [
+    0,
+    2.6,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "photo",
+     "n": 5,
+     "at": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "There was someone new at the edge. Pale face. Red eyes. Smiling.",
+   "set": "room",
+   "cam": [
+    0.4,
+    2.6,
+    4.6
+   ],
+   "cam2": [
+    0.82,
+    2.6,
+    2.2
+   ],
+   "look": [
+    0.55,
+    2.6,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "photo",
+     "n": 5,
+     "at": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ],
+   "red": 1,
+   "look2": [
+    0.82,
+    2.55,
+    0
+   ]
+  },
+  {
+   "say": "I ran and woke up my parents. They counted it too.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#2a1a10",
+     "do": "idle",
+     "rot": 20,
+     "face": "scared"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#8a5a3a",
+     "top": "flannel",
+     "hair": "#333",
+     "do": "idle",
+     "rot": -20,
+     "face": "scared"
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "Four, said my mom, and she started to cry with relief.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    6.6
+   ],
+   "cam2": [
+    0,
+    2.6,
+    5.2
+   ],
+   "look": [
+    0,
+    2.6,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "photo",
+     "n": 4,
+     "at": [
+      0,
+      2.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then she tucked my little brother in, kissed Dad goodnight, and walked straight past me.",
+   "set": "room",
+   "cam": [
+    0,
+    2.8,
+    8.5
+   ],
+   "cam2": [
+    0,
+    2.6,
+    7
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -3,
+      0,
+      0.5
+     ],
+     "shirt": "#8a3f8f",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#2a1a10",
+     "do": "walk",
+     "to": [
+      2.5,
+      0,
+      0.5
+     ],
+     "rot": 90
+    },
+    {
+     "at": [
+      0,
+      0,
+      -1
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "I looked at the photo one more time. There were still four people in it.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    6.6
+   ],
+   "cam2": [
+    0,
+    2.6,
+    5.2
+   ],
+   "look": [
+    0,
+    2.6,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "photo",
+     "n": 4,
+     "at": [
+      0,
+      2.6,
+      0
+     ],
+     "who": [
+      0,
+      1,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I just wasn't one of them anymore.",
+   "set": "room",
+   "cam": [
+    0,
+    2.4,
+    4.2
+   ],
+   "cam2": [
+    0,
+    2.35,
+    3
+   ],
+   "look": [
+    0,
+    2.25,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7f6a",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "face": "sad"
+    }
+   ],
+   "red": 1,
+   "hold": 1.5
+  }
+ ]
+}

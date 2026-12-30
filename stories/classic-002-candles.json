@@ -1,0 +1,578 @@
+{
+ "title": "In this town, your candle burns as long as someone remembers you",
+ "voice": "am_adam",
+ "speed": 1.1,
+ "style": "classic",
+ "shots": [
+  {
+   "say": "In this town, everyone has a candle that burns as long as someone remembers them.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.3,
+    4.8
+   ],
+   "look": [
+    0,
+    1.7,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      1
+     ],
+     "at": [
+      -0.8,
+      1.02,
+      -1.6
+     ]
+    },
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      1.3
+     ],
+     "at": [
+      0,
+      1.02,
+      -1.6
+     ]
+    },
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      0.9
+     ],
+     "at": [
+      0.8,
+      1.02,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Popular people have tall ones. Lonely people have tiny ones.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.3,
+    4.8
+   ],
+   "look": [
+    0,
+    1.7,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      1.6
+     ],
+     "at": [
+      -0.7,
+      1.02,
+      -1.6
+     ]
+    },
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      0.18
+     ],
+     "at": [
+      0.7,
+      1.02,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My grandpa's candle was so small, it barely covered a coin.",
+   "set": "home",
+   "cam": [
+    0.6,
+    2.4,
+    4.6
+   ],
+   "cam2": [
+    0.2,
+    1.9,
+    2.6
+   ],
+   "look": [
+    0,
+    1.3,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      0.14
+     ],
+     "at": [
+      0,
+      1.02,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He forgets everything now. His keys. His birthday. Even me.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    8
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6.4
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#4f7fc0",
+     "top": "flannel",
+     "hair": "#dddddd",
+     "pants": "#5a4a3a",
+     "do": "idle",
+     "rot": 20,
+     "face": "blank"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "scale": 0.85,
+     "face": "sad",
+     "rot": -20,
+     "long": 1
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "So every day after school, I told him the same stories about himself.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "shirt": "#4f7fc0",
+     "top": "flannel",
+     "hair": "#dddddd",
+     "pants": "#5a4a3a",
+     "do": "idle",
+     "rot": 25,
+     "face": "smile"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0.3
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "point",
+     "scale": 0.85,
+     "face": "smile",
+     "rot": -25,
+     "long": 1
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "And every day, his candle grew a little bit taller.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.3,
+    4.8
+   ],
+   "look": [
+    0,
+    1.7,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      0.75
+     ],
+     "at": [
+      0,
+      1.02,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then one morning, I woke up and my own candle was huge.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.3,
+    4.8
+   ],
+   "look": [
+    0,
+    1.7,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      1.9
+     ],
+     "at": [
+      0,
+      1.02,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I didn't understand. I don't have that many friends.",
+   "set": "home",
+   "cam": [
+    0,
+    2.5,
+    4.6
+   ],
+   "cam2": [
+    0,
+    2.4,
+    3.4
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "scale": 1,
+     "face": "scared",
+     "long": 1
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Then I found grandpa's notebook. Every single page said the same thing.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "hold",
+     "scale": 0.85,
+     "face": "blank",
+     "long": 1
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Her name is Lily. She is your granddaughter. Do not forget her.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.4
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#4f7fc0",
+     "top": "flannel",
+     "hair": "#dddddd",
+     "pants": "#5a4a3a",
+     "do": "idle",
+     "rot": 25,
+     "face": "sad"
+    },
+    {
+     "at": [
+      1,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "scale": 0.85,
+     "face": "sad",
+     "rot": -25,
+     "long": 1
+    }
+   ],
+   "props": [],
+   "stat": "DO NOT FORGET LILY"
+  },
+  {
+   "say": "He couldn't remember me. So he spent all night, every night, trying.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.3,
+    4.8
+   ],
+   "look": [
+    0,
+    1.7,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      1.9
+     ],
+     "at": [
+      -0.6,
+      1.02,
+      -1.6
+     ]
+    },
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      1.1
+     ],
+     "at": [
+      0.6,
+      1.02,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I sat down next to him and opened the notebook.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.8
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.8,
+      0,
+      0
+     ],
+     "shirt": "#4f7fc0",
+     "top": "flannel",
+     "hair": "#dddddd",
+     "pants": "#5a4a3a",
+     "do": "idle",
+     "rot": 20,
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "hold",
+     "scale": 0.85,
+     "face": "smile",
+     "rot": -20,
+     "long": 1
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "And this time, I wrote one for him.",
+   "set": "home",
+   "cam": [
+    0,
+    2.5,
+    6
+   ],
+   "cam2": [
+    0,
+    2.2,
+    4
+   ],
+   "look": [
+    0,
+    1.7,
+    -1.2
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "candle",
+     "size": [
+      0.16,
+      1.6
+     ],
+     "at": [
+      0,
+      1.02,
+      -1.6
+     ]
+    }
+   ],
+   "hold": 1.5
+  }
+ ]
+}
