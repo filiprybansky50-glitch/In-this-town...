@@ -1,13 +1,14 @@
 # Making a new video
 
-Four videos a day (the owner's choice), at 9:00, 13:00, 17:00 and 21:00 Central
-European time. All are made and uploaded in one run just after 9:00: the first
-public, the others private with `publishAt` set to their slot. Claude picks the
-ideas; make them strong (a hook in the first sentence, a clear twist or payoff).
+Eight videos a day (the owner's choice; Claude picks ideas and times), in Central
+European time: 9:00, 11:00, 13:00, 15:00, 17:00, 19:00, 21:00 and 23:00. All are
+made and uploaded in one run just after 9:00: the first public, the others private
+with `publishAt` set to their slot. Make them strong (a hook in the first
+sentence, a clear twist or payoff) and follow current trends where they fit.
 
 - **"In this town..."**: `stories/NNN-name.json`. A strange town rule, a
   first-person scary story and a twist. About 1 minute, night sets.
-- **"What if...?"** (the 13:00 slot):
+- **"What if...?"** (see the line-up):
   `stories/whatif-NNN-name.json`. A 3D simulation of "What if X happened for 5
   seconds?", with `"mood": "bright"`, a second-by-second countdown in each shot's
   `tag`, and one short fact in `stat`. 35 to 60 seconds, daylight sets, moving
@@ -29,12 +30,17 @@ Steps:
 
 Daily line-up:
 
-- **9:00 and 21:00, night style** (no `style` field): scary "In this town" story.
-- **13:00**: "What if...?" (facts checked, see step 3).
-- **17:00, classic style** (`"style": "classic"`, file `stories/classic-NNN-name.json`):
-  yellow round-headed characters, white captions, bright warm sets (`suburb`, `home`,
-  `bakery`; add more as needed) and a heartfelt story with an emotional twist
-  rather than horror. Show what the narration mentions on screen.
+- **9:00, 15:00, 21:00, night style** (no `style` field): scary "In this town" story.
+- **11:00 and 19:00**: "What if...?" (facts checked, see step 3).
+- **13:00 and 17:00, classic style** (`"style": "classic"`, file
+  `stories/classic-NNN-name.json`): yellow round-headed characters, white captions,
+  bright warm sets (`suburb`, `home`, `bakery`; add more as needed) and a heartfelt
+  story with an emotional twist. Show what the narration mentions on screen.
+- **23:00, trend slot**: search the web that morning for what is trending in short
+  videos and make an original take on it (file `stories/trend-NNN-name.json`).
+
+Trends are inspiration only: no copied scripts, characters, brands, real people,
+music or footage, no made-up news, and no dangerous challenges.
 
 Night style (the owner wants the style of Roblox "In this town" videos): rounded blocky
 characters with detailed clothes and chunky hair, soft shadows, glowing lights,
