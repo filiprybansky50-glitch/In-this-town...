@@ -1,0 +1,2074 @@
+{
+ "title": "What if every human jumped at midnight",
+ "voice": "am_adam",
+ "speed": 1.08,
+ "mood": "bright",
+ "sources": [
+  "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+  "Arithmetic: 8e9*60 kg = 4.8e11 kg; 5.97e24/4.8e11 = 1.2e13; 0.3 m / 1.2e13 = 2.4e-14 m, under 1/1000 of 1e-10 m; 8e9/2 per m2 = 4000 km2 = 63 km square"
+ ],
+ "shots": [
+  {
+   "say": "What if every person on Earth jumped at the exact same moment, at midnight?",
+   "set": "park",
+   "cam": [
+    0,
+    4.6,
+    13
+   ],
+   "cam2": [
+    0,
+    4,
+    11
+   ],
+   "look": [
+    0,
+    1.4,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -2.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      2.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": [],
+   "tag": "What if?",
+   "stat": "8 billion jumpers"
+  },
+  {
+   "say": "First, we need everyone in one place. All eight billion of us.",
+   "set": "park",
+   "cam": [
+    0,
+    6,
+    15
+   ],
+   "cam2": [
+    0,
+    7,
+    17
+   ],
+   "look": [
+    0,
+    1,
+    -3
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -2.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      2.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": [],
+   "tag": "Step 1",
+   "stat": "Gather everybody"
+  },
+  {
+   "say": "Standing two people per square meter, we'd fit in a square about sixty four kilometers wide.",
+   "set": "park",
+   "cam": [
+    5,
+    6,
+    14
+   ],
+   "cam2": [
+    2,
+    5,
+    12
+   ],
+   "look": [
+    0,
+    1,
+    -3
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -2.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      2.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": [],
+   "tag": "Step 1",
+   "stat": "~64 x 64 km"
+  },
+  {
+   "say": "Three. Two. One.",
+   "set": "park",
+   "cam": [
+    0,
+    3,
+    10
+   ],
+   "cam2": [
+    0,
+    2.8,
+    9
+   ],
+   "look": [
+    0,
+    1.6,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -2.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      2.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": [],
+   "tag": "3... 2... 1...",
+   "stat": "Get ready"
+  },
+  {
+   "say": "Jump!",
+   "set": "park",
+   "cam": [
+    0,
+    3,
+    11
+   ],
+   "cam2": [
+    0,
+    3,
+    11
+   ],
+   "look": [
+    0,
+    2,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      1,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      1,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      1,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      1,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      1,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -2.5,
+      1,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.0,
+      1,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.5,
+      1,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      2.0,
+      1,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.5,
+      1,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -3.0,
+      1,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      1,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      1,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      1,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      1,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    }
+   ],
+   "props": [],
+   "tag": "JUMP!",
+   "stat": "30 cm high",
+   "shake": 0.03
+  },
+  {
+   "say": "While we're in the air, the Earth really does move the other way.",
+   "set": "studio",
+   "cam": [
+    0,
+    4,
+    13
+   ],
+   "cam2": [
+    0,
+    4,
+    11
+   ],
+   "look": [
+    0,
+    3.6,
+    -4
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "size": [
+      2.2
+     ],
+     "color": "#2f7fe0",
+     "glow": 0.2,
+     "at": [
+      0,
+      4,
+      -4
+     ],
+     "to": [
+      0,
+      3.7,
+      -4
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.8360000000000001
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      -0.66,
+      4.55,
+      -2.284
+     ],
+     "to": [
+      -0.66,
+      4.25,
+      -2.284
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.66
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      0.77,
+      3.56,
+      -2.284
+     ],
+     "to": [
+      0.77,
+      3.2600000000000002,
+      -2.284
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.44000000000000006
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      0.33,
+      4.99,
+      -2.284
+     ],
+     "to": [
+      0.33,
+      4.69,
+      -2.284
+     ]
+    }
+   ],
+   "tag": "In the air",
+   "stat": "Action and reaction",
+   "bg": "#060a22",
+   "floor": "#060a22"
+  },
+  {
+   "say": "But Earth weighs about twelve trillion times more than all of us together.",
+   "set": "studio",
+   "cam": [
+    0,
+    4,
+    13
+   ],
+   "cam2": [
+    0,
+    4,
+    11
+   ],
+   "look": [
+    0,
+    3.6,
+    -4
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "size": [
+      2.2
+     ],
+     "color": "#2f7fe0",
+     "glow": 0.2,
+     "at": [
+      0,
+      4,
+      -4
+     ],
+     "to": [
+      0,
+      4,
+      -4
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.8360000000000001
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      -0.66,
+      4.55,
+      -2.284
+     ],
+     "to": [
+      -0.66,
+      4.55,
+      -2.284
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.66
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      0.77,
+      3.56,
+      -2.284
+     ],
+     "to": [
+      0.77,
+      3.56,
+      -2.284
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.44000000000000006
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      0.33,
+      4.99,
+      -2.284
+     ],
+     "to": [
+      0.33,
+      4.99,
+      -2.284
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.05
+     ],
+     "color": "#ffd23f",
+     "glow": 1,
+     "at": [
+      2.9,
+      5.6,
+      -4
+     ]
+    }
+   ],
+   "tag": "The problem",
+   "stat": "Earth: 6 x 10\u00b2\u2074 kg",
+   "bg": "#060a22",
+   "floor": "#060a22"
+  },
+  {
+   "say": "So it moves less than one thousandth of the width of a single atom.",
+   "set": "studio",
+   "cam": [
+    0,
+    4,
+    11
+   ],
+   "cam2": [
+    0,
+    4,
+    8
+   ],
+   "look": [
+    0,
+    3.6,
+    -4
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "size": [
+      2.2
+     ],
+     "color": "#2f7fe0",
+     "glow": 0.2,
+     "at": [
+      0,
+      4,
+      -4
+     ],
+     "to": [
+      0,
+      3.98,
+      -4
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.8360000000000001
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      -0.66,
+      4.55,
+      -2.284
+     ],
+     "to": [
+      -0.66,
+      4.53,
+      -2.284
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.66
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      0.77,
+      3.56,
+      -2.284
+     ],
+     "to": [
+      0.77,
+      3.54,
+      -2.284
+     ]
+    },
+    {
+     "kind": "ball",
+     "size": [
+      0.44000000000000006
+     ],
+     "color": "#3fae5a",
+     "glow": 0.15,
+     "at": [
+      0.33,
+      4.99,
+      -2.284
+     ],
+     "to": [
+      0.33,
+      4.970000000000001,
+      -2.284
+     ]
+    }
+   ],
+   "tag": "Result",
+   "stat": "Less than 1/1000 of an atom",
+   "bg": "#060a22",
+   "floor": "#060a22"
+  },
+  {
+   "say": "Then gravity pulls us back down, and pulls the Earth right back with us.",
+   "set": "park",
+   "cam": [
+    0,
+    3,
+    11
+   ],
+   "cam2": [
+    0,
+    3,
+    10
+   ],
+   "look": [
+    0,
+    1.5,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -2.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      2.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": [],
+   "tag": "Landing",
+   "stat": "Everything goes back"
+  },
+  {
+   "say": "The real problem starts after. Eight billion people, one small square, all trying to get home.",
+   "set": "park",
+   "cam": [
+    0,
+    5,
+    13
+   ],
+   "cam2": [
+    0,
+    3.6,
+    10
+   ],
+   "look": [
+    0,
+    1.4,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      -2.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      2.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      3.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      -3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "idle",
+     "face": "scared"
+    }
+   ],
+   "props": [],
+   "tag": "After",
+   "stat": "Worst traffic ever",
+   "shake": 0.02
+  },
+  {
+   "say": "Would you jump? Comment yes or no.",
+   "set": "park",
+   "cam": [
+    0,
+    2.8,
+    9
+   ],
+   "cam2": [
+    0,
+    2.6,
+    7
+   ],
+   "look": [
+    0,
+    1.8,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      -3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#e8432e",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      0.0
+     ],
+     "shirt": "#2f9e4f",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      0.0
+     ],
+     "shirt": "#8a3f8f",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -2.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8743b",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#1fa3a3",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#e8432e",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      2.0,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.5,
+      0,
+      -1.9
+     ],
+     "shirt": "#2f9e4f",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#d9a514",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      -1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#8a3f8f",
+     "top": "puffer",
+     "hair": "#8a4b22",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      0.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -3.8
+     ],
+     "shirt": "#1fa3a3",
+     "top": "stripe",
+     "hair": "#c98a2a",
+     "long": 1,
+     "do": "wave",
+     "face": "smile"
+    },
+    {
+     "at": [
+      3.0,
+      0,
+      -3.8
+     ],
+     "shirt": "#e8432e",
+     "top": "flannel",
+     "hair": "#111",
+     "long": 0,
+     "do": "wave",
+     "face": "smile"
+    }
+   ],
+   "props": [],
+   "tag": "Your turn",
+   "stat": "Yes or no?",
+   "hold": 1.4
+  }
+ ]
+}

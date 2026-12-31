@@ -1,0 +1,1065 @@
+{
+ "title": "Grandma and I put one wish in a jar every New Year",
+ "voice": "am_adam",
+ "speed": 1.08,
+ "style": "classic",
+ "shots": [
+  {
+   "say": "Every New Year's Eve, my grandma and I write one wish each, and drop it in a jar.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    8
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6.4
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "shirt": "#8a5fb0",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#e8e8e8",
+     "pants": "#4a4a58",
+     "do": "idle",
+     "face": "smile",
+     "rot": 20
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0.2
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "long": 1,
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "face": "smile",
+     "scale": 0.85,
+     "rot": -20
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "The rule is simple. You never read the other person's wish.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.2,
+    4
+   ],
+   "look": [
+    0,
+    1.6,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.42,
+      0.1
+     ],
+     "color": "#d9a441",
+     "at": [
+      0,
+      2.03,
+      -1.6
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.46,
+      0.12
+     ],
+     "color": "#bcd9e8",
+     "at": [
+      0,
+      1.08,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      -0.11,
+      1.2,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -24
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffe08a",
+     "at": [
+      0.09,
+      1.29,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ff9ec0",
+     "at": [
+      -0.14,
+      1.38,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -26
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#9ee6a0",
+     "at": [
+      -0.19,
+      1.47,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      5
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      -0.44,
+      1.55,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      0.44,
+      1.55,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "When I was six, I wished for a puppy. When I was eight, I wished to fly.",
+   "set": "home",
+   "cam": [
+    0,
+    2.5,
+    6
+   ],
+   "cam2": [
+    0,
+    2.3,
+    4.6
+   ],
+   "look": [
+    0,
+    1.9,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "long": 1,
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "wave",
+     "face": "smile",
+     "scale": 0.7
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Grandma always wrote very fast, like she already knew what she wanted.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    6.5
+   ],
+   "cam2": [
+    -0.4,
+    2.4,
+    4.8
+   ],
+   "look": [
+    -0.3,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#8a5fb0",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#e8e8e8",
+     "pants": "#4a4a58",
+     "do": "hold",
+     "face": "smile"
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Then I got older. Last year, I said the jar was for babies, and went to a party.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    8
+   ],
+   "cam2": [
+    0,
+    2.4,
+    6.4
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "shirt": "#8a5fb0",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#e8e8e8",
+     "pants": "#4a4a58",
+     "do": "idle",
+     "face": "sad",
+     "rot": 20
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0.2
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "long": 1,
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "face": "blank",
+     "scale": 0.85,
+     "rot": -20
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "She smiled and said, that's all right. I'll save your paper.",
+   "set": "home",
+   "cam": [
+    0,
+    2.5,
+    5.4
+   ],
+   "cam2": [
+    0,
+    2.4,
+    3.8
+   ],
+   "look": [
+    0,
+    2.3,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#8a5fb0",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#e8e8e8",
+     "pants": "#4a4a58",
+     "do": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "This New Year, her chair is empty. Only the jar is on the table.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.2,
+    4
+   ],
+   "look": [
+    0,
+    1.6,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.42,
+      0.1
+     ],
+     "color": "#d9a441",
+     "at": [
+      0,
+      2.03,
+      -1.6
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.46,
+      0.12
+     ],
+     "color": "#bcd9e8",
+     "at": [
+      0,
+      1.08,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      0.17,
+      1.2,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      21
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffe08a",
+     "at": [
+      0.2,
+      1.29,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -27
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ff9ec0",
+     "at": [
+      -0.11,
+      1.38,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      4
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#9ee6a0",
+     "at": [
+      -0.06,
+      1.47,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      19
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      -0.13,
+      1.56,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -24
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffe08a",
+     "at": [
+      -0.1,
+      1.65,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ff9ec0",
+     "at": [
+      0.17,
+      1.74,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      23
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#9ee6a0",
+     "at": [
+      0.06,
+      1.83,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -14
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      0.12,
+      1.92,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -18
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      -0.44,
+      1.55,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      0.44,
+      1.55,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So I broke the rule. I opened her wishes, one by one.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.3,
+    5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "long": 1,
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "hold",
+     "face": "sad",
+     "scale": 1
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Ten little papers. Ten years. Every single one said the same thing.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.2,
+    4
+   ],
+   "look": [
+    0,
+    1.6,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.42,
+      0.1
+     ],
+     "color": "#d9a441",
+     "at": [
+      0,
+      2.03,
+      -1.6
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.46,
+      0.12
+     ],
+     "color": "#bcd9e8",
+     "at": [
+      0,
+      1.08,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      -0.13,
+      1.2,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -12
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffe08a",
+     "at": [
+      0.05,
+      1.29,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      16
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ff9ec0",
+     "at": [
+      0.18,
+      1.38,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      24
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#9ee6a0",
+     "at": [
+      0.15,
+      1.47,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -25
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      0.14,
+      1.56,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -9
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffe08a",
+     "at": [
+      0.07,
+      1.65,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      2
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ff9ec0",
+     "at": [
+      -0.1,
+      1.74,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -15
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#9ee6a0",
+     "at": [
+      -0.01,
+      1.83,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -25
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      0.18,
+      1.92,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      22
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffe08a",
+     "at": [
+      0.15,
+      2.01,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      5
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      -0.44,
+      1.55,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      0.44,
+      1.55,
+      -1.6
+     ]
+    }
+   ]
+  },
+  {
+   "say": "One more New Year with her.",
+   "set": "home",
+   "cam": [
+    0,
+    2.5,
+    5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    3
+   ],
+   "look": [
+    0,
+    2.2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "long": 1,
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "idle",
+     "face": "sad",
+     "scale": 1
+    }
+   ],
+   "props": [],
+   "stat": "ONE MORE NEW YEAR WITH HER"
+  },
+  {
+   "say": "At the bottom was one more, newer than the rest. It had my name on it.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.2,
+    4
+   ],
+   "look": [
+    0,
+    1.6,
+    -1.6
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "cylinder",
+     "size": [
+      0.42,
+      0.1
+     ],
+     "color": "#d9a441",
+     "at": [
+      0,
+      2.03,
+      -1.6
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "size": [
+      0.46,
+      0.12
+     ],
+     "color": "#bcd9e8",
+     "at": [
+      0,
+      1.08,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.3,
+      0.11,
+      0.22
+     ],
+     "color": "#ffffff",
+     "at": [
+      0.14,
+      1.2,
+      -1.6
+     ],
+     "rot": [
+      0,
+      0,
+      -30
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      -0.44,
+      1.55,
+      -1.6
+     ]
+    },
+    {
+     "size": [
+      0.04,
+      1,
+      0.04
+     ],
+     "color": "#dff2ff",
+     "at": [
+      0.44,
+      1.55,
+      -1.6
+     ]
+    }
+   ],
+   "stat": "FOR MIA"
+  },
+  {
+   "say": "It said, I got ten. That is more than I asked for. Now go, and fill the jar with someone you love.",
+   "set": "home",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#2f7bd0",
+     "top": "hoodie",
+     "long": 1,
+     "hair": "#5a3418",
+     "pants": "#31508c",
+     "do": "hold",
+     "face": "smile",
+     "scale": 1
+    }
+   ],
+   "props": [],
+   "hold": 1.6
+  }
+ ]
+}
