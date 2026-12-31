@@ -1,0 +1,491 @@
+{
+ "title": "Night guard rules for Hollow Lake",
+ "voice": "am_adam",
+ "speed": 1.08,
+ "shots": [
+  {
+   "say": "Welcome to your first night shift at Hollow Lake. Read these rules, or don't come back.",
+   "set": "lake",
+   "cam": [
+    0,
+    4,
+    13
+   ],
+   "cam2": [
+    0,
+    3,
+    9
+   ],
+   "look": [
+    0,
+    1.6,
+    -6
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -1
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "rot": 180
+    }
+   ]
+  },
+  {
+   "say": "Rule one. Stay on the dock. The wood is the only thing it cannot touch.",
+   "set": "lake",
+   "cam": [
+    2.6,
+    3.4,
+    8
+   ],
+   "cam2": [
+    1.8,
+    2.8,
+    6.6
+   ],
+   "look": [
+    0,
+    1,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "look"
+    }
+   ]
+  },
+  {
+   "say": "Rule two. At midnight the water goes completely still. Do not look down.",
+   "set": "lake",
+   "cam": [
+    0,
+    2.8,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.2
+   ],
+   "look": [
+    0,
+    1.8,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "Rule three. If you hear splashing behind you, keep facing the lamp.",
+   "set": "lake",
+   "cam": [
+    1.2,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0.8,
+    2.5,
+    4.6
+   ],
+   "look": [
+    0.4,
+    2,
+    -0.6
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "rot": 60,
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "Rule four. A little girl may ask you for help. She will say she can't swim.",
+   "set": "lake",
+   "cam": [
+    -0.6,
+    3,
+    6.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    4.2
+   ],
+   "look": [
+    1.8,
+    0.8,
+    -1.8
+   ],
+   "actors": [
+    {
+     "at": [
+      2.5,
+      -0.75,
+      -1.8
+     ],
+     "shirt": "#cfd8e8",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#101418",
+     "skin": "#cfe0e8",
+     "do": "idle",
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "say": "She is not lying. She never learned. That is why she is still down there.",
+   "set": "lake",
+   "cam": [
+    -0.6,
+    3,
+    6.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    4.2
+   ],
+   "look": [
+    1.8,
+    0.8,
+    -1.8
+   ],
+   "actors": [
+    {
+     "at": [
+      2.5,
+      -0.75,
+      -1.8
+     ],
+     "shirt": "#cfd8e8",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#101418",
+     "skin": "#cfe0e8",
+     "do": "idle",
+     "scale": 0.8,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "say": "Rule five. Do not give her your hand.",
+   "set": "lake",
+   "cam": [
+    -2,
+    3,
+    6
+   ],
+   "cam2": [
+    -1.4,
+    2.6,
+    4.6
+   ],
+   "look": [
+    1,
+    1,
+    -1.2
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "point",
+     "rot": 180
+    },
+    {
+     "at": [
+      2.5,
+      -0.75,
+      -1.8
+     ],
+     "shirt": "#cfd8e8",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#101418",
+     "skin": "#cfe0e8",
+     "do": "idle",
+     "scale": 0.8
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "The last guard broke rule five. We found his jacket, dry, folded on the dock.",
+   "set": "lake",
+   "cam": [
+    0,
+    3.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.6,
+    4
+   ],
+   "look": [
+    0,
+    0.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "size": [
+      1.2,
+      0.25,
+      0.9
+     ],
+     "at": [
+      0,
+      0.2,
+      0
+     ],
+     "color": "#d9a514"
+    },
+    {
+     "size": [
+      0.9,
+      0.14,
+      0.6
+     ],
+     "at": [
+      0,
+      0.4,
+      0
+     ],
+     "color": "#b8880f"
+    },
+    {
+     "size": [
+      0.3,
+      0.14,
+      0.9
+     ],
+     "at": [
+      -0.62,
+      0.32,
+      0.15
+     ],
+     "color": "#a97c0a"
+    },
+    {
+     "size": [
+      0.3,
+      0.14,
+      0.9
+     ],
+     "at": [
+      0.62,
+      0.32,
+      0.15
+     ],
+     "color": "#a97c0a"
+    }
+   ]
+  },
+  {
+   "say": "The last three guards all thought these rules were a joke. They laughed at rule two, and they looked.",
+   "set": "lake",
+   "cam": [
+    -2.6,
+    3,
+    7
+   ],
+   "cam2": [
+    -1.6,
+    2.6,
+    5.4
+   ],
+   "look": [
+    0,
+    1.8,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "blank"
+    }
+   ]
+  },
+  {
+   "say": "Rule six. If your radio says your own name, it is not us.",
+   "set": "lake",
+   "cam": [
+    0,
+    2.5,
+    4.6
+   ],
+   "cam2": [
+    0,
+    2.4,
+    3.2
+   ],
+   "look": [
+    0,
+    2.2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "hold",
+     "face": "scared"
+    }
+   ]
+  },
+  {
+   "say": "Rule seven, the only one that matters. Your shift ends at sunrise. Not one minute before.",
+   "set": "lake",
+   "cam": [
+    0,
+    5,
+    11
+   ],
+   "cam2": [
+    0,
+    3.6,
+    8
+   ],
+   "look": [
+    0,
+    1.6,
+    -6
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -1
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "rot": 0
+    }
+   ]
+  },
+  {
+   "say": "You have been reading this for one minute. The water behind you is now completely still.",
+   "set": "lake",
+   "cam": [
+    0,
+    2.6,
+    6
+   ],
+   "cam2": [
+    0,
+    2.4,
+    3.6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#d9a514",
+     "top": "puffer",
+     "hair": "#3a2414",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "scared"
+    },
+    {
+     "at": [
+      2.3,
+      -0.3,
+      -0.6
+     ],
+     "shirt": "#cfd8e8",
+     "top": "stripe",
+     "long": 1,
+     "hair": "#101418",
+     "skin": "#cfe0e8",
+     "do": "idle",
+     "scale": 0.8,
+     "face": "creepy"
+    }
+   ],
+   "red": 1,
+   "shake": 0.02,
+   "hold": 1.6
+  }
+ ]
+}

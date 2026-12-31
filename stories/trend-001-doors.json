@@ -1,0 +1,764 @@
+{
+ "title": "Only one of these signs is true. Which door do you open?",
+ "voice": "am_adam",
+ "speed": 1.08,
+ "mood": "bright",
+ "shots": [
+  {
+   "say": "Three doors. Only one is safe. You have to find it before I count to five.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.4,
+    15
+   ],
+   "cam2": [
+    0,
+    3,
+    13.2
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      1.05,
+      0,
+      2.6
+     ],
+     "shirt": "#e8e8e8",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "rot": 180,
+     "do": "idle",
+     "scale": 0.55
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "tag": "Pick a door",
+   "stat": "Only ONE sign is true"
+  },
+  {
+   "say": "Here is the only clue you get. Exactly one of the three signs is telling the truth.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.4,
+    15
+   ],
+   "cam2": [
+    0,
+    3,
+    13.2
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      1.05,
+      0,
+      2.6
+     ],
+     "shirt": "#e8e8e8",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "rot": 180,
+     "do": "idle",
+     "scale": 0.55
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "stat": "Only ONE sign is true"
+  },
+  {
+   "say": "Choose wrong, and the floor behind that door simply isn't there.",
+   "set": "studio",
+   "cam": [
+    -3,
+    3.6,
+    14
+   ],
+   "cam2": [
+    0,
+    3,
+    12.5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      1.05,
+      0,
+      2.6
+     ],
+     "shirt": "#e8e8e8",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "rot": 180,
+     "do": "idle",
+     "scale": 0.55
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "tag": "Careful",
+   "stat": "One guess only"
+  },
+  {
+   "say": "The red door says, the safe door is this one.",
+   "set": "studio",
+   "cam": [
+    -2.15,
+    2.6,
+    7
+   ],
+   "cam2": [
+    -2.15,
+    2.4,
+    5.2
+   ],
+   "look": [
+    -2.15,
+    2.1,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0.7
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52"
+  },
+  {
+   "say": "The blue door says, the safe door is not this one.",
+   "set": "studio",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.2
+   ],
+   "look": [
+    0,
+    2.1,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0.7
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52"
+  },
+  {
+   "say": "The green door says, the safe door is not red.",
+   "set": "studio",
+   "cam": [
+    2.15,
+    2.6,
+    7
+   ],
+   "cam2": [
+    2.15,
+    2.4,
+    5.2
+   ],
+   "look": [
+    2.15,
+    2.1,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0.7
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52"
+  },
+  {
+   "say": "Pause now if you want to solve it. Five. Four. Three. Two. One.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.4,
+    15
+   ],
+   "cam2": [
+    0,
+    3,
+    13.2
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      1.05,
+      0,
+      2.6
+     ],
+     "shirt": "#e8e8e8",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "rot": 180,
+     "do": "idle",
+     "scale": 0.55
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "tag": "Your turn",
+   "stat": "Pause here"
+  },
+  {
+   "say": "Still stuck? Do what puzzle solvers do. Pretend each door is safe, and count the true signs.",
+   "set": "studio",
+   "cam": [
+    -3,
+    3.6,
+    14
+   ],
+   "cam2": [
+    0,
+    3,
+    12.5
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      1.05,
+      0,
+      2.6
+     ],
+     "shirt": "#e8e8e8",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "rot": 180,
+     "do": "idle",
+     "scale": 0.55
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "tag": "The trick",
+   "stat": "Test every door"
+  },
+  {
+   "say": "If red were safe, the red sign and the blue sign would both be true. That breaks the rule.",
+   "set": "studio",
+   "cam": [
+    0,
+    3,
+    13
+   ],
+   "cam2": [
+    0,
+    2.7,
+    11.6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "tag": "Red?",
+   "stat": "2 true signs"
+  },
+  {
+   "say": "If green were safe, the blue sign and the green sign would both be true. Broken again.",
+   "set": "studio",
+   "cam": [
+    0,
+    3,
+    13
+   ],
+   "cam2": [
+    0,
+    2.7,
+    11.6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "tag": "Green?",
+   "stat": "2 true signs"
+  },
+  {
+   "say": "If blue is safe, red is lying, blue is lying, and only green tells the truth.",
+   "set": "studio",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.2
+   ],
+   "look": [
+    0,
+    2.1,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0.7
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "tag": "Blue?",
+   "stat": "1 true sign"
+  },
+  {
+   "say": "So you open the blue door, even though it told you not to. Did you get it? Comment your answer.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.4,
+    15
+   ],
+   "cam2": [
+    0,
+    3,
+    13.2
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      1.05,
+      0,
+      2.6
+     ],
+     "shirt": "#e8e8e8",
+     "top": "hoodie",
+     "hair": "#2b1b12",
+     "pants": "#31508c",
+     "rot": 180,
+     "do": "idle",
+     "scale": 0.55
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#d63a3a",
+     "text": "THE SAFE|DOOR IS|THIS ONE",
+     "at": [
+      -2.15,
+      0,
+      0
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f6fe0",
+     "text": "THE SAFE|DOOR IS NOT|THIS ONE",
+     "at": [
+      0,
+      0,
+      0.7
+     ]
+    },
+    {
+     "kind": "door",
+     "color": "#2f9e4f",
+     "text": "THE SAFE|DOOR IS|NOT RED",
+     "at": [
+      2.15,
+      0,
+      0
+     ]
+    }
+   ],
+   "bg": "#171033",
+   "floor": "#2a1f52",
+   "hold": 1.6,
+   "tag": "BLUE",
+   "stat": "Did you get it?"
+  }
+ ]
+}
