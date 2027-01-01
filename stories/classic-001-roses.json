@@ -439,7 +439,8 @@
      "face": "sad",
      "do": "hands"
     }
-   ]
+   ],
+   "bike": 1
   },
   {
    "say": "On the wall was a calendar. My birthday had a big red circle, and one word. Bike.",
@@ -473,7 +474,8 @@
      "face": "sad",
      "rot": 25
     }
-   ]
+   ],
+   "bike": 1
   },
   {
    "say": "All those roses weren't hiding something bad. They were hiding how hard she was trying.",
