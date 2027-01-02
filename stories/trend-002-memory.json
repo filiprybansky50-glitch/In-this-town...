@@ -1,0 +1,1592 @@
+{
+ "title": "Can you spot what changes? Three rounds, one try each",
+ "voice": "am_adam",
+ "speed": 1.08,
+ "mood": "bright",
+ "shots": [
+  {
+   "say": "Your memory gets three tests. Most people are fine on the first one. Watch closely.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Memory test",
+   "stat": "3 rounds"
+  },
+  {
+   "say": "Round one. Six shapes. Remember all of them. Look at the colors, and look at the places.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 1",
+   "stat": "Memorise"
+  },
+  {
+   "say": "Close your eyes. Three. Two. One.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 1",
+   "stat": "Eyes closed"
+  },
+  {
+   "say": "Open them. Something is gone. What was it?",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 1",
+   "stat": "What is missing?"
+  },
+  {
+   "say": "Say your answer out loud before I tell you.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 1",
+   "stat": "Say it"
+  },
+  {
+   "say": "It was the purple ball, in the bottom middle.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Answer",
+   "stat": "Purple ball"
+  },
+  {
+   "say": "Round two. Six new shapes. This time, nothing will disappear.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "box",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 2",
+   "stat": "Memorise"
+  },
+  {
+   "say": "Close your eyes. Three. Two. One.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 2",
+   "stat": "Eyes closed"
+  },
+  {
+   "say": "Open them. What is different now?",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "box",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 2",
+   "stat": "What moved?"
+  },
+  {
+   "say": "Check the top row. Then check the bottom row. Got it?",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "box",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 2",
+   "stat": "Pause now"
+  },
+  {
+   "say": "The two boxes on the top row swapped places. Green and red.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "box",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    },
+    {
+     "kind": "cylinder",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.55,
+      1.1,
+      0.55
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "box",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      1.1,
+      1.1,
+      1.1
+     ],
+     "rot": [
+      20,
+      30,
+      0
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Answer",
+   "stat": "Green and red swapped"
+  },
+  {
+   "say": "Last round, and the hardest. Six balls. Take a good look.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#f2c230",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 3",
+   "stat": "Memorise"
+  },
+  {
+   "say": "Close your eyes. Three. Two. One.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 3",
+   "stat": "Eyes closed"
+  },
+  {
+   "say": "Open them. One color is not the one you saw.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff4fa0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 3",
+   "stat": "Which one?"
+  },
+  {
+   "say": "Take your time. Pause the video if you need to. Lock in your answer.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff4fa0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "tag": "Round 3",
+   "stat": "Pause now"
+  },
+  {
+   "say": "The yellow ball turned pink. How many did you get? Comment your score.",
+   "set": "studio",
+   "cam": [
+    0,
+    3.5,
+    11.8
+   ],
+   "cam2": [
+    0,
+    3.5,
+    11
+   ],
+   "look": [
+    0,
+    3.5,
+    0
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "ball",
+     "color": "#2f6fe0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#2f9e4f",
+     "glow": 0.3,
+     "at": [
+      0,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#e0483e",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      4.6,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff4fa0",
+     "glow": 0.3,
+     "at": [
+      -1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#8a4fd0",
+     "glow": 0.3,
+     "at": [
+      0,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    },
+    {
+     "kind": "ball",
+     "color": "#ff8c2a",
+     "glow": 0.3,
+     "at": [
+      1.9,
+      2.4,
+      0
+     ],
+     "size": [
+      0.65
+     ]
+    }
+   ],
+   "bg": "#101634",
+   "floor": "#1d2658",
+   "hold": 1.6,
+   "tag": "Your score",
+   "stat": "0, 1, 2 or 3?"
+  }
+ ]
+}

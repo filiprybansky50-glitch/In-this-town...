@@ -1,0 +1,697 @@
+{
+ "title": "Our elevator has a button for a floor that does not exist",
+ "voice": "am_adam",
+ "speed": 1.08,
+ "shots": [
+  {
+   "say": "Our elevator has a button marked zero. The building has no floor zero.",
+   "set": "elevator",
+   "cam": [
+    0,
+    2.8,
+    9
+   ],
+   "cam2": [
+    0,
+    2.6,
+    6.6
+   ],
+   "look": [
+    0.8,
+    2.4,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.4,
+      0,
+      -0.4
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle"
+    }
+   ],
+   "props": [
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      -0.75,
+      2.3,
+      2
+     ],
+     "to": [
+      -2.5,
+      2.3,
+      2
+     ]
+    },
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      0.75,
+      2.3,
+      2
+     ],
+     "to": [
+      2.5,
+      2.3,
+      2
+     ]
+    }
+   ],
+   "stat": "FLOOR G"
+  },
+  {
+   "say": "Every tenant signs the same rule. If it lights up by itself, take the stairs.",
+   "set": "elevator",
+   "cam": [
+    0,
+    2.8,
+    8.5
+   ],
+   "cam2": [
+    0,
+    2.6,
+    7
+   ],
+   "look": [
+    0,
+    2.1,
+    -0.5
+   ],
+   "actors": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "shirt": "#6a7f9a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#dddddd",
+     "do": "idle",
+     "face": "sad"
+    },
+    {
+     "at": [
+      0.6,
+      0,
+      -0.4
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Mrs. Doyle in four B ignored it. The next week, a new family moved into four B.",
+   "set": "elevator",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.4
+   ],
+   "look": [
+    0,
+    2.2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "shirt": "#6a7f9a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#dddddd",
+     "do": "idle",
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      -2.5,
+      2.3,
+      2
+     ],
+     "to": [
+      -0.75,
+      2.3,
+      2
+     ]
+    },
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      2.5,
+      2.3,
+      2
+     ],
+     "to": [
+      0.75,
+      2.3,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Last night, I was carrying groceries, and my arms were full. The button lit up. I got in anyway.",
+   "set": "elevator",
+   "cam": [
+    0,
+    2.8,
+    8.5
+   ],
+   "cam2": [
+    0,
+    2.6,
+    7
+   ],
+   "look": [
+    0,
+    2.1,
+    -0.5
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -0.4
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "hold"
+    }
+   ],
+   "props": [
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      -2.5,
+      2.3,
+      2
+     ],
+     "to": [
+      -0.75,
+      2.3,
+      2
+     ]
+    },
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      2.5,
+      2.3,
+      2
+     ],
+     "to": [
+      0.75,
+      2.3,
+      2
+     ]
+    }
+   ],
+   "stat": "FLOOR 1"
+  },
+  {
+   "say": "The doors closed. The numbers counted down. Three. Two. One. G.",
+   "set": "elevator",
+   "cam": [
+    0.8,
+    3,
+    7
+   ],
+   "cam2": [
+    1.4,
+    2.8,
+    5.4
+   ],
+   "look": [
+    1.4,
+    2.4,
+    -2
+   ],
+   "actors": [
+    {
+     "at": [
+      1,
+      0,
+      -0.6
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "scared"
+    }
+   ],
+   "props": [],
+   "stat": "GOING DOWN"
+  },
+  {
+   "say": "Then zero.",
+   "set": "elevator",
+   "cam": [
+    0,
+    2.5,
+    4.6
+   ],
+   "cam2": [
+    0,
+    2.4,
+    3.2
+   ],
+   "look": [
+    0,
+    2.3,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -0.4
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "scared"
+    }
+   ],
+   "props": [],
+   "red": 1,
+   "stat": "FLOOR 0",
+   "shake": 0.02
+  },
+  {
+   "say": "It looked exactly like our lobby. Same rug. Same mailboxes. Just very quiet.",
+   "set": "room",
+   "cam": [
+    2,
+    3,
+    7
+   ],
+   "cam2": [
+    -1,
+    2.8,
+    6
+   ],
+   "look": [
+    0,
+    1.8,
+    -1
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -0.4
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "look",
+     "face": "blank"
+    }
+   ],
+   "props": [],
+   "red": 1
+  },
+  {
+   "say": "Mrs. Doyle was there, sorting her mail. She didn't look surprised to see me.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    7.5
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5.6
+   ],
+   "look": [
+    0,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -0.75,
+      0,
+      0
+     ],
+     "shirt": "#6a7f9a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#dddddd",
+     "do": "hold",
+     "rot": 35,
+     "face": "blank"
+    },
+    {
+     "at": [
+      0.85,
+      0,
+      0
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "rot": -35,
+     "face": "scared"
+    }
+   ],
+   "props": [],
+   "red": 1
+  },
+  {
+   "say": "You're early, she said. And she pointed at a brand new mailbox.",
+   "set": "room",
+   "cam": [
+    0,
+    2.6,
+    7
+   ],
+   "cam2": [
+    0.6,
+    2.4,
+    5.6
+   ],
+   "look": [
+    0.4,
+    2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      -1.4,
+      0,
+      0.4
+     ],
+     "shirt": "#6a7f9a",
+     "top": "flannel",
+     "long": 1,
+     "hair": "#dddddd",
+     "do": "point",
+     "rot": 40,
+     "face": "smile"
+    }
+   ],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#a8843a",
+     "text": "RESERVED",
+     "at": [
+      1,
+      0,
+      -1
+     ]
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "It already had my name on it. Under the name was a move in date.",
+   "set": "room",
+   "cam": [
+    1,
+    2.6,
+    5.4
+   ],
+   "cam2": [
+    1,
+    2.5,
+    3.6
+   ],
+   "look": [
+    1,
+    2.4,
+    -1
+   ],
+   "actors": [],
+   "props": [
+    {
+     "kind": "door",
+     "color": "#a8843a",
+     "text": "YOUR NAME|MOVE IN:|TOMORROW",
+     "at": [
+      1,
+      0,
+      -1
+     ]
+    }
+   ],
+   "red": 1
+  },
+  {
+   "say": "I ran back and hit every button. Only one of them worked.",
+   "set": "elevator",
+   "cam": [
+    0.6,
+    2.8,
+    7
+   ],
+   "cam2": [
+    1.2,
+    2.6,
+    5.4
+   ],
+   "look": [
+    1.2,
+    2.3,
+    -1.6
+   ],
+   "actors": [
+    {
+     "at": [
+      0.5,
+      0,
+      -0.6
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "point",
+     "face": "scared"
+    }
+   ],
+   "props": [],
+   "red": 1
+  },
+  {
+   "say": "I got home. I locked the door. I haven't touched that elevator since.",
+   "set": "elevator",
+   "cam": [
+    0,
+    2.8,
+    8.5
+   ],
+   "cam2": [
+    0,
+    2.6,
+    7
+   ],
+   "look": [
+    0,
+    2.1,
+    -0.5
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -0.4
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      -0.75,
+      2.3,
+      2
+     ],
+     "to": [
+      -2.5,
+      2.3,
+      2
+     ]
+    },
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      0.75,
+      2.3,
+      2
+     ],
+     "to": [
+      2.5,
+      2.3,
+      2
+     ]
+    }
+   ],
+   "stat": "FLOOR G"
+  },
+  {
+   "say": "It is now eleven fifty nine. I live on the third floor. And I can hear it coming up for me.",
+   "set": "elevator",
+   "cam": [
+    0,
+    2.6,
+    8
+   ],
+   "cam2": [
+    0,
+    2.4,
+    5
+   ],
+   "look": [
+    0,
+    2.2,
+    0
+   ],
+   "actors": [
+    {
+     "at": [
+      0,
+      0,
+      -0.4
+     ],
+     "shirt": "#e8743b",
+     "top": "hoodie",
+     "hair": "#1d1410",
+     "pants": "#2b3f6b",
+     "do": "idle",
+     "face": "scared"
+    }
+   ],
+   "props": [
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      -2.5,
+      2.3,
+      2
+     ],
+     "to": [
+      -0.75,
+      2.3,
+      2
+     ]
+    },
+    {
+     "size": [
+      1.5,
+      4.6,
+      0.1
+     ],
+     "color": "#aab0bc",
+     "at": [
+      2.5,
+      2.3,
+      2
+     ],
+     "to": [
+      0.75,
+      2.3,
+      2
+     ]
+    }
+   ],
+   "shake": 0.025,
+   "red": 1,
+   "hold": 1.6,
+   "stat": "11:59 PM"
+  }
+ ]
+}
